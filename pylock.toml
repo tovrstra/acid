@@ -407,10 +407,10 @@ wheels = [
 
 [[packages]]
 name = "mdit-py-plugins"
-version = "0.6.1"
+version = "0.7.0"
 index = "https://pypi.org/simple"
-sdist = { url = "https://files.pythonhosted.org/packages/59/fc/f8d0863f8862f25602c0404d75568e89fb6b4109804645e5cdfb1be5cf56/mdit_py_plugins-0.6.1.tar.gz", upload-time = 2026-05-13T09:03:38Z, size = 56114, hashes = { sha256 = "a2bca0f039f39dbd35fb74ae1b5f998608c437463371f0ff7f49a19a17a114d0" } }
-wheels = [{ url = "https://files.pythonhosted.org/packages/a5/69/6da5581c6a7fede7dc261bf4e67d6adca4196f176b43288b55b3db395b6e/mdit_py_plugins-0.6.1-py3-none-any.whl", upload-time = 2026-05-13T09:03:37Z, size = 66663, hashes = { sha256 = "214c82fb2ac524472ab6a5bcab1de80f73b50443e187f401bfd77efbc7c6481d" } }]
+sdist = { url = "https://files.pythonhosted.org/packages/ad/a4/77a4e1be19fd9b08993c76d5e54979ac836b327754f1f5fecfed1b56cc67/mdit_py_plugins-0.7.0.tar.gz", upload-time = 2026-11-10T16:29:31Z, size = 51268, hashes = { sha256 = "26d2179227aaf4d1dc7acffe7a738cbd15cade6b5a61cff0a2cbf9fed93efede" } }
+wheels = [{ url = "https://files.pythonhosted.org/packages/4d/d3/d07e61326f150944ead0da9d0b39fb20d7fa367bbc951b10fca6bb1c7382/mdit_py_plugins-0.7.0-py3-none-any.whl", upload-time = 2026-11-10T16:29:29Z, size = 72937, hashes = { sha256 = "7f8e30403f3dd8bfe3afcdcbc6e61066d3f2e714167507b9c26eb385ec399353" } }]
 
 [[packages]]
 name = "mdurl"
@@ -705,24 +705,24 @@ wheels = [{ url = "https://files.pythonhosted.org/packages/2c/5c/4f68370847b561a
 
 [[packages]]
 name = "stepup"
-version = "4.3.0a2"
+version = "4.3.2"
 index = "https://pypi.org/simple"
-sdist = { url = "https://files.pythonhosted.org/packages/2f/d3/6850d28c2f8cd8f4051c177da170f62e3dbb8b917caeeb717c8663258dea/stepup-4.3.0a2.tar.gz", upload-time = 2026-12-01T17:44:49Z, size = 445448, hashes = { sha256 = "711735e00edc02e3e390d1865fe036a98f833625f692cd43f1defdb9defb64de" } }
-wheels = [{ url = "https://files.pythonhosted.org/packages/c0/b8/5db25e6338a41adadd5abdbf7a541701278533df34015d22a19c25738fc9/stepup-4.3.0a2-py3-none-any.whl", upload-time = 2026-12-01T17:44:47Z, size = 457840, hashes = { sha256 = "fdff5c382d36107c2ebb497fdb6660f9099d20701a0d91947e7d979ca0da0705" } }]
+sdist = { url = "https://files.pythonhosted.org/packages/14/4a/c037d463b58c2897f574ae14b3ebdd6f8b95148d8bdd42900db169bb32ba/stepup-4.3.2.tar.gz", upload-time = 2026-12-10T07:50:03Z, size = 447547, hashes = { sha256 = "ca3dddf7fb0e8f548616b0727c79fc989aff20acbed79ca89e696ab8fa162142" } }
+wheels = [{ url = "https://files.pythonhosted.org/packages/8e/35/93aa4c6d921676999c0dc0e045ae8658cb4860e6e34b6736f7600c07d592/stepup-4.3.2-py3-none-any.whl", upload-time = 2026-12-10T07:50:00Z, size = 459697, hashes = { sha256 = "aaeb47f990a756b0360148610789bfc86983ec1130f6d32504e5a376f84ddd1a" } }]
 
 [[packages]]
 name = "stepup-data"
-version = "4.3.0a1"
+version = "4.3.0"
 index = "https://pypi.org/simple"
-sdist = { url = "https://files.pythonhosted.org/packages/e1/6f/0922a2c3bf6b2a7c65aa3b07466fe64350b29ae29e0ebe22b6ce9f74f37e/stepup_data-4.3.0a1.tar.gz", upload-time = 2026-12-01T18:08:54Z, size = 110540, hashes = { sha256 = "27ef5fd1fb9430a0fc66c5f09cbc9cae5ad67d72fa3f767927eecd28efc3d01d" } }
-wheels = [{ url = "https://files.pythonhosted.org/packages/cd/b2/6bbd2dee0d6f401b50abfad0fee10f6c936290cc6c3aa462235f3c2204ee/stepup_data-4.3.0a1-py3-none-any.whl", upload-time = 2026-12-01T18:08:53Z, size = 88587, hashes = { sha256 = "1484334c32bef4c2d1ee9fb69e73e57af6c23cb3efa0e79b4c63f626075e9684" } }]
+sdist = { url = "https://files.pythonhosted.org/packages/03/cb/48ea6eb65f592f6ac34fed65f73616f6a6a8273e100d9078cba7df9c2220/stepup_data-4.3.0.tar.gz", upload-time = 2026-12-04T19:54:17Z, size = 110475, hashes = { sha256 = "cb67ecbb67b6c974d70dce141dff5bbcac73af297a20bf17f224803506f83b24" } }
+wheels = [{ url = "https://files.pythonhosted.org/packages/55/79/0d56a4b8275045b711dcf30e3a389a9998254d1cec68bceadd8e066f2fd3/stepup_data-4.3.0-py3-none-any.whl", upload-time = 2026-12-04T19:54:15Z, size = 88543, hashes = { sha256 = "3c62780918149c2b3f6243712b121e1274c87cb45d7a0e21b5177cae742feaa4" } }]
 
 [[packages]]
 name = "stepup-report"
-version = "4.3.0a1"
+version = "4.3.1"
 index = "https://pypi.org/simple"
-sdist = { url = "https://files.pythonhosted.org/packages/8e/23/ae05cf62a3d2390037f011bc2019a7584496dc6504e965bc7a95506b930e/stepup_report-4.3.0a1.tar.gz", upload-time = 2026-12-02T12:18:59Z, size = 88478, hashes = { sha256 = "8eab9dcb7fbbc9c0da2a99dd67928f379a78ca1adffab6985a9e8f44fd5df461" } }
-wheels = [{ url = "https://files.pythonhosted.org/packages/d3/cf/cde1095bbd8ec8a71b1e16b13db97b22991a502d74f8aecd7a03e299b605/stepup_report-4.3.0a1-py3-none-any.whl", upload-time = 2026-12-02T12:18:58Z, size = 82527, hashes = { sha256 = "52409a3210569e5703b4b4cbb6587aa87a2879a3cd459bc4cab4998199ec8c9d" } }]
+sdist = { url = "https://files.pythonhosted.org/packages/82/6a/885df0f5a000ae16faf123252360d4cc74756b620c780cd9debcee44c46c/stepup_report-4.3.1.tar.gz", upload-time = 2026-12-10T08:42:29Z, size = 154068, hashes = { sha256 = "c59da6c314fb6fa65cf467053b7ee7f446b0290f086996d1c482c71dc2e39c06" } }
+wheels = [{ url = "https://files.pythonhosted.org/packages/6c/d7/4c42d501969b3370e3c26002bb0a83f9b9dc71d03faaed0a19668566b337/stepup_report-4.3.1-py3-none-any.whl", upload-time = 2026-12-10T08:42:27Z, size = 151004, hashes = { sha256 = "2a7005ac6278f6df40a568df7641339232f77fb20542342bafa5c28b6868f38e" } }]
 
 [[packages]]
 name = "svg-path"

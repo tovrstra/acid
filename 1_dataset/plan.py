@@ -83,8 +83,7 @@ plot_out = [
 run(f"./scripts/plot.py {shq(plot_inp)} {shq(plot_out)}", inp=plot_inp, out=plot_out)
 compile_typst(
     "overview.typ",
-    inp=["output/kernels.csv", "settings.json", "output/settings.json"],
-    sysinp={
+    sys_input_paths={
         "official_settings": "settings.json",
         "used_settings": "output/settings.json",
         "kernels": "output/kernels.csv",
